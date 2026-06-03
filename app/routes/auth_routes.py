@@ -87,7 +87,7 @@ def register(data : login,db : Session = Depends(getdb)):
     
 
 @router.post("/refreshtoken")
-def getcurrentuser(refreshtoken: str, db: Session = Depends(getdb)):
+def refreshtoken(refreshtoken: str, db: Session = Depends(getdb)):
     
     try:
         
